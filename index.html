@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rainbow Skull Pong</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-wrapper">
+      <header>
+        <h1>Rainbow Skull Pong</h1>
+        <p>Player 1: W/S &nbsp;|&nbsp; Player 2: ↑/↓ &nbsp;|&nbsp; Press Space to serve</p>
+      </header>
+      <canvas id="game" width="900" height="520" aria-label="Rainbow skull pong game"></canvas>
+      <div class="hud">
+        <span id="left-score">0</span>
+        <span class="divider">:</span>
+        <span id="right-score">0</span>
+      </div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
